@@ -137,3 +137,4 @@ Deliberate fixes made during the refactor:
   here reads from environment variables.
 - Deterministic, tested core: `pytest` covers loaders, seeds, propagation,
   sentiment scoring, aggregation and the report.
+# nba-twitter-sentiment
