@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nba-sentiment"
+version = "1.0.0"
+description = "NBA player transfer sentiment vs. team rivalry analysis, backed by a Neo4j graph"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Gustavo Gobetti" }]
+dependencies = [
+    "neo4j>=5.20",
+    "vaderSentiment>=3.3.2",
+    "networkx>=3.2",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+ingestion = [
+    "selenium>=4.20",
+    "tweepy>=4.14",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+nba-sentiment = "nba_sentiment.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

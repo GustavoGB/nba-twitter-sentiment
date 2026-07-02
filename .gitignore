@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+
+# Secrets / local config
+.env
+twitter_credentials.json
+
+# Generated pipeline artifacts (rebuild with `nba-sentiment run-all`)
+data/processed/sentiment/*.json
+results/aggregated/*.json
+results/figures/*.png
+results/rivalries/*.json
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Neo4j local volume (if mounted here)
+.neo4j/
